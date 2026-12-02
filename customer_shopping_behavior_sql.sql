@@ -81,7 +81,7 @@ from customer
 where previous_purchases>5
 group by subscription_status
 
--- Q10.What is the revenue contribution of each age group?
+-- Q10.What is the revenue contribution of each age group...?
 select age_group,sum(purchase_amount) as Total_revenue
 from customer
 group by age_group
